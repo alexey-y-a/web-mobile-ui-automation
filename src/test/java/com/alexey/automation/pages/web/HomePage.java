@@ -39,4 +39,10 @@ public class HomePage extends BasePage {
     public boolean isMainCategoriesLinkDisplayed() {
         return waitForVisible(MAIN_CATEGORIES_LINK).isDisplayed();
     }
+
+    public SearchResultsPage search(String query) {
+        type(SEARCH_INPUT, query);
+        click(SEARCH_BUTTON);
+        return new SearchResultsPage(driver).waitForLoaded();
+    }
 }

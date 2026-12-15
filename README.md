@@ -65,3 +65,4 @@ src/test/resources/
 - Шаг: `step_001`. Создан каркас репозитория, добавлены `README.md` и `.gitignore`
 - Шаг: `step_002`. Добавлены Maven-каркас, зависимости, `config.properties` и класс `ConfigReader`.
 - Шаг: `step_003`. Добавлены фабрика WebDriver, базовый веб-тест, Base Page, Home Page, smoke-тест главной страницы и закреплена версия Surefire для TestNG-сьютов.
+- Шаг: `step_004`. Добавлены поиск на главной странице, Page Object результатов поиска, позитивные и негативные сценарии поиска через DataProvider.
