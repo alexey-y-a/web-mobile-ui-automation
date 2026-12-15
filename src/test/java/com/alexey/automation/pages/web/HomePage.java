@@ -45,4 +45,9 @@ public class HomePage extends BasePage {
         click(SEARCH_BUTTON);
         return new SearchResultsPage(driver).waitForLoaded();
     }
+
+    public CategoriesPage openCategories() {
+        click(MAIN_CATEGORIES_LINK);
+        return new CategoriesPage(driver).waitForLoaded();
+    }
 }
