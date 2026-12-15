@@ -33,4 +33,11 @@ public class SearchResultsPage extends BasePage {
     public String getNoResultsMessage() {
         return waitForVisible(NO_RESULTS_MESSAGE).getText().trim();
     }
+
+    public BookPage openBook(String title) {
+        By bookLink = By.xpath("//li[contains(concat(' ', normalize-space(@class), ' '), ' booklink ')]"
+                + "//span[@class='title' and normalize-space()='" + title + "']/ancestor::a[1]");
+        click(bookLink);
+        return new BookPage(driver).waitForLoaded();
+    }
 }
