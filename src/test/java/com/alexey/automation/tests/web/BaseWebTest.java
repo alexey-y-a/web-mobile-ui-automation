@@ -21,4 +21,8 @@ public abstract class BaseWebTest {
             driver = null;
         }
     }
+
+    public WebDriver getDriver() {
+        return driver;
+    }
 }
