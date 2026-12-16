@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="web-suite" verbose="1">
+    <listeners>
+        <listener class-name="com.alexey.automation.listeners.WebTestListener"/>
+    </listeners>
+    <test name="web-tests">
+        <classes>
+            <class name="com.alexey.automation.tests.web.HomePageTest"/>
+            <class name="com.alexey.automation.tests.web.SearchTest"/>
+            <class name="com.alexey.automation.tests.web.BookPageTest"/>
+            <class name="com.alexey.automation.tests.web.CatalogNavigationTest"/>
+        </classes>
+    </test>
+</suite>
