@@ -4,6 +4,8 @@
         <classes>
             <class name="com.alexey.automation.tests.mobile.MobileSmokeTest"/>
             <class name="com.alexey.automation.tests.mobile.MobileSearchTest"/>
+            <class name="com.alexey.automation.tests.mobile.MobileArticleTest"/>
+            <class name="com.alexey.automation.tests.mobile.MobileScrollTest"/>
         </classes>
     </test>
 </suite>
