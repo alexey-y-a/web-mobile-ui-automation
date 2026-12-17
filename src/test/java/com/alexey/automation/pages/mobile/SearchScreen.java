@@ -32,6 +32,12 @@ public class SearchScreen extends BaseMobilePage {
         return waitForVisible(resultTitle).isDisplayed();
     }
 
+    public ArticleScreen openResult(String title) {
+        By resultRow = By.xpath("//android.widget.TextView[@text='" + title + "']/..");
+        click(resultRow);
+        return new ArticleScreen(driver).waitForLoaded(title);
+    }
+
     private void closeSearchWidgetPromoIfPresent() {
         if (isDisplayedNow(WIDGET_PROMO_CLOSE)) {
             click(WIDGET_PROMO_CLOSE);
