@@ -41,4 +41,10 @@ public abstract class BaseMobilePage {
     protected void click(By locator) {
         wait.until(ExpectedConditions.elementToBeClickable(locator)).click();
     }
+
+    protected void type(By locator, String text) {
+        WebElement element = waitForVisible(locator);
+        element.clear();
+        element.sendKeys(text);
+    }
 }

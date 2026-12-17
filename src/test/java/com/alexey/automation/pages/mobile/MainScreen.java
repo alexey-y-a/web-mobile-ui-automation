@@ -28,6 +28,11 @@ public class MainScreen extends BaseMobilePage {
         return waitForVisible(SEARCH_TAB).isDisplayed();
     }
 
+    public SearchScreen openSearch() {
+        click(SEARCH_TAB);
+        return new SearchScreen(driver).waitForLoaded();
+    }
+
     private void skipOnboardingIfPresent() {
         for (int step = 0; step < 6; step++) {
             if (isDisplayedNow(ONBOARDING_SKIP)) {
