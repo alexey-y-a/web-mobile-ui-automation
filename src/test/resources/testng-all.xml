@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="all-suite" verbose="1">
+    <listeners>
+        <listener class-name="com.alexey.automation.listeners.WebTestListener"/>
+        <listener class-name="com.alexey.automation.listeners.MobileTestListener"/>
+    </listeners>
+    <test name="web-tests">
+        <classes>
+            <class name="com.alexey.automation.tests.web.HomePageTest"/>
+            <class name="com.alexey.automation.tests.web.SearchTest"/>
+            <class name="com.alexey.automation.tests.web.BookPageTest"/>
+            <class name="com.alexey.automation.tests.web.CatalogNavigationTest"/>
+        </classes>
+    </test>
+    <test name="mobile-tests">
+        <classes>
+            <class name="com.alexey.automation.tests.mobile.MobileSmokeTest"/>
+            <class name="com.alexey.automation.tests.mobile.MobileSearchTest"/>
+            <class name="com.alexey.automation.tests.mobile.MobileArticleTest"/>
+            <class name="com.alexey.automation.tests.mobile.MobileScrollTest"/>
+            <class name="com.alexey.automation.tests.mobile.MobileLanguageTest"/>
+        </classes>
+    </test>
+</suite>

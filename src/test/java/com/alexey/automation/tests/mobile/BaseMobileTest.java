@@ -21,4 +21,8 @@ public abstract class BaseMobileTest {
             driver = null;
         }
     }
+
+    public AndroidDriver getDriver() {
+        return driver;
+    }
 }
