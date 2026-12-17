@@ -3,6 +3,7 @@
     <test name="mobile-tests">
         <classes>
             <class name="com.alexey.automation.tests.mobile.MobileSmokeTest"/>
+            <class name="com.alexey.automation.tests.mobile.MobileSearchTest"/>
         </classes>
     </test>
 </suite>
