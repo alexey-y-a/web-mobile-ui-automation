@@ -7,6 +7,7 @@ import org.openqa.selenium.By;
 public class ArticleScreen extends BaseMobilePage {
 
     private static final By PAGE_WEB_VIEW = By.id("org.wikipedia:id/page_web_view");
+    private static final By LANGUAGE_BUTTON = By.id("org.wikipedia:id/page_language");
     private static final By TOOLBAR_TIP = By.xpath("//*[@text='Got it']");
 
     public ArticleScreen(AndroidDriver driver) {
@@ -26,6 +27,16 @@ public class ArticleScreen extends BaseMobilePage {
 
     public boolean isTextDisplayed(String text) {
         return waitForVisible(textLocator(text)).isDisplayed();
+    }
+
+    public ArticleScreen waitForText(String text) {
+        waitForVisible(textLocator(text));
+        return this;
+    }
+
+    public LanguagesScreen openLanguages() {
+        click(LANGUAGE_BUTTON);
+        return new LanguagesScreen(driver).waitForLoaded();
     }
 
     public ArticleScreen scrollToText(String text) {

@@ -6,6 +6,7 @@
             <class name="com.alexey.automation.tests.mobile.MobileSearchTest"/>
             <class name="com.alexey.automation.tests.mobile.MobileArticleTest"/>
             <class name="com.alexey.automation.tests.mobile.MobileScrollTest"/>
+            <class name="com.alexey.automation.tests.mobile.MobileLanguageTest"/>
         </classes>
     </test>
 </suite>
